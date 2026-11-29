@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29 02:07:45",
+  "generated_at": "2026-11-29 08:06:41",
   "channel_count": 510,
-  "programme_count": 144599,
+  "programme_count": 144548,
   "channels": [
     {
       "name": "ABC Australia 澳洲公廣頻道",
@@ -2184,7 +2184,7 @@
     {
       "name": "深圳少儿",
       "source": "gdct_noauth",
-      "programme_count": 304,
+      "programme_count": 294,
       "date_range": {
         "start": "2026-11-23",
         "end": "2026-12-01"
@@ -2337,7 +2337,7 @@
     {
       "name": "睛彩广场舞",
       "source": "gdct_noauth",
-      "programme_count": 117,
+      "programme_count": 109,
       "date_range": {
         "start": "2026-11-23",
         "end": "2026-12-01"
@@ -2346,7 +2346,7 @@
     {
       "name": "睛彩竞技",
       "source": "gdct_noauth",
-      "programme_count": 114,
+      "programme_count": 110,
       "date_range": {
         "start": "2026-11-23",
         "end": "2026-12-01"
@@ -2355,7 +2355,7 @@
     {
       "name": "睛彩篮球",
       "source": "gdct_noauth",
-      "programme_count": 99,
+      "programme_count": 89,
       "date_range": {
         "start": "2026-11-23",
         "end": "2026-12-01"
@@ -2364,7 +2364,7 @@
     {
       "name": "睛彩青少",
       "source": "gdct_noauth",
-      "programme_count": 123,
+      "programme_count": 113,
       "date_range": {
         "start": "2026-11-23",
         "end": "2026-12-01"
@@ -2508,7 +2508,7 @@
     {
       "name": "魅力时尚",
       "source": "gdct_noauth",
-      "programme_count": 92,
+      "programme_count": 83,
       "date_range": {
         "start": "2026-11-23",
         "end": "2026-11-30"
