@@ -16,7 +16,7 @@ https://github.com/litiande03/epg/raw/refs/heads/master/pl.xml.gz
 在大多数IPTV播放器中，您可以直接设置EPG源为上述URL。
 
 ## 更新信息
-- **最后更新时间**: 2026-11-30 05:02:06 (北京时间)
+- **最后更新时间**: 2026-11-30 11:01:55 (北京时间)
 - **频道总数**: 510
 
 ## 频道列表
@@ -146,7 +146,7 @@ https://github.com/litiande03/epg/raw/refs/heads/master/pl.xml.gz
 | CCTV-10 科教 | gdct_noauth | 318 | 2026-11-24 至 2026-12-02 |
 | CCTV-11 戏曲 | gdct_noauth | 201 | 2026-11-24 至 2026-12-02 |
 | CCTV-12 社会与法 | gdct_noauth | 299 | 2026-11-24 至 2026-12-02 |
-| CCTV-13 新闻 | gdct_noauth | 329 | 2026-11-24 至 2026-12-02 |
+| CCTV-13 新闻 | gdct_noauth | 331 | 2026-11-24 至 2026-12-02 |
 | CCTV-14 少儿 | gdct_noauth | 181 | 2026-11-24 至 2026-12-02 |
 | CCTV-15 音乐 | gdct_noauth | 165 | 2026-11-24 至 2026-12-02 |
 | CCTV-16 奥林匹克 | gdct_noauth | 180 | 2026-11-24 至 2026-12-01 |
@@ -158,7 +158,7 @@ https://github.com/litiande03/epg/raw/refs/heads/master/pl.xml.gz
 | CCTV-4 中文国际美洲 | gdct_noauth | 293 | 2026-11-24 至 2026-11-30 |
 | CCTV-4K | gdct_noauth | 333 | 2026-11-24 至 2026-12-02 |
 | CCTV-5 体育 | gdct_noauth | 188 | 2026-11-24 至 2026-11-30 |
-| CCTV-5+ 体育赛事 | gdct_noauth | 183 | 2026-11-24 至 2026-12-02 |
+| CCTV-5+ 体育赛事 | gdct_noauth | 184 | 2026-11-24 至 2026-12-02 |
 | CCTV-6 电影 | gdct_noauth | 289 | 2026-11-24 至 2026-12-02 |
 | CCTV-7 国防 军事 | gdct_noauth | 336 | 2026-11-24 至 2026-12-02 |
 | CCTV-8 电视剧 | gdct_noauth | 336 | 2026-11-24 至 2026-12-02 |
@@ -222,7 +222,7 @@ https://github.com/litiande03/epg/raw/refs/heads/master/pl.xml.gz
 | 少儿动画 | gdct_noauth | 227 | 2026-11-24 至 2026-12-01 |
 | 山东卫视 | gdct_noauth | 335 | 2026-11-24 至 2026-12-02 |
 | 山东卫视4K | gdct_noauth | 294 | 2026-11-24 至 2026-12-01 |
-| 山东教育 | gdct_noauth | 243 | 2026-11-24 至 2026-12-01 |
+| 山东教育 | gdct_noauth | 241 | 2026-11-24 至 2026-12-01 |
 | 山西卫视 | gdct_noauth | 364 | 2026-11-24 至 2026-12-02 |
 | 岭南戏曲 | gdct_noauth | 280 | 2026-11-24 至 2026-12-02 |
 | 广东4K | gdct_noauth | 141 | 2026-11-24 至 2026-12-01 |
@@ -264,7 +264,7 @@ https://github.com/litiande03/epg/raw/refs/heads/master/pl.xml.gz
 | 海南卫视 | gdct_noauth | 383 | 2026-11-24 至 2026-12-01 |
 | 深圳卫视 | gdct_noauth | 431 | 2026-11-24 至 2026-12-02 |
 | 深圳卫视4K | gdct_noauth | 431 | 2026-11-24 至 2026-12-02 |
-| 深圳少儿 | gdct_noauth | 304 | 2026-11-24 至 2026-12-02 |
+| 深圳少儿 | gdct_noauth | 294 | 2026-11-24 至 2026-12-02 |
 | 深圳电视剧 | gdct_noauth | 287 | 2026-11-24 至 2026-12-02 |
 | 深圳都市 | gdct_noauth | 358 | 2026-11-24 至 2026-12-02 |
 | 深圳龙岗 | gdct_noauth | 150 | 2026-11-24 至 2026-11-29 |
@@ -281,10 +281,10 @@ https://github.com/litiande03/epg/raw/refs/heads/master/pl.xml.gz
 | 爱综艺 | gdct_noauth | 182 | 2026-11-24 至 2026-12-01 |
 | 珠海 | gdct_noauth | 213 | 2026-11-24 至 2026-12-01 |
 | 甘肃卫视 | gdct_noauth | 424 | 2026-11-24 至 2026-12-01 |
-| 睛彩广场舞 | gdct_noauth | 110 | 2026-11-24 至 2026-12-02 |
-| 睛彩竞技 | gdct_noauth | 123 | 2026-11-24 至 2026-12-02 |
-| 睛彩篮球 | gdct_noauth | 98 | 2026-11-24 至 2026-12-02 |
-| 睛彩青少 | gdct_noauth | 130 | 2026-11-24 至 2026-12-02 |
+| 睛彩广场舞 | gdct_noauth | 102 | 2026-11-24 至 2026-12-02 |
+| 睛彩竞技 | gdct_noauth | 114 | 2026-11-24 至 2026-12-02 |
+| 睛彩篮球 | gdct_noauth | 90 | 2026-11-24 至 2026-12-02 |
+| 睛彩青少 | gdct_noauth | 120 | 2026-11-24 至 2026-12-02 |
 | 经典电影 | gdct_noauth | 124 | 2026-11-24 至 2026-12-01 |
 | 经济科教 | gdct_noauth | 263 | 2026-11-24 至 2026-12-01 |
 | 老故事 | gdct_noauth | 399 | 2026-11-24 至 2026-12-01 |
@@ -300,7 +300,7 @@ https://github.com/litiande03/epg/raw/refs/heads/master/pl.xml.gz
 | 陕西卫视 | gdct_noauth | 288 | 2026-11-24 至 2026-12-01 |
 | 青海卫视 | gdct_noauth | 310 | 2026-11-24 至 2026-12-01 |
 | 韶关新闻综合 | gdct_noauth | 232 | 2026-11-24 至 2026-12-01 |
-| 魅力时尚 | gdct_noauth | 92 | 2026-11-24 至 2026-12-01 |
+| 魅力时尚 | gdct_noauth | 83 | 2026-11-24 至 2026-12-01 |
 | 黑龙江卫视 | gdct_noauth | 359 | 2026-11-24 至 2026-12-01 |
 | 广西乐思购 | gx | 47 | 2026-11-24 至 2026-12-02 |
 | 广西卫视 | gx | 309 | 2026-11-24 至 2026-12-02 |
