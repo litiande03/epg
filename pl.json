@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04 10:05:48",
+  "generated_at": "2026-12-04 20:06:21",
   "channel_count": 510,
-  "programme_count": 147668,
+  "programme_count": 148582,
   "channels": [
     {
       "name": "ABC Australia 澳洲公廣頻道",
@@ -24,7 +24,7 @@
     {
       "name": "ARIRANG阿里郎頻道",
       "source": "4gtv",
-      "programme_count": 457,
+      "programme_count": 459,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -357,7 +357,7 @@
     {
       "name": "TV5MONDE STYLE HD 生活時尚",
       "source": "4gtv",
-      "programme_count": 375,
+      "programme_count": 409,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -420,7 +420,7 @@
     {
       "name": "三立綜合台",
       "source": "4gtv",
-      "programme_count": 176,
+      "programme_count": 174,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1086,7 +1086,7 @@
     {
       "name": "CCTV-1 综合",
       "source": "gdct_noauth",
-      "programme_count": 362,
+      "programme_count": 360,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1113,7 +1113,7 @@
     {
       "name": "CCTV-12 社会与法",
       "source": "gdct_noauth",
-      "programme_count": 296,
+      "programme_count": 298,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1131,7 +1131,7 @@
     {
       "name": "CCTV-14 少儿",
       "source": "gdct_noauth",
-      "programme_count": 169,
+      "programme_count": 171,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1158,7 +1158,7 @@
     {
       "name": "CCTV-17 农业 农村",
       "source": "gdct_noauth",
-      "programme_count": 325,
+      "programme_count": 326,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1230,7 +1230,7 @@
     {
       "name": "CCTV-5+ 体育赛事",
       "source": "gdct_noauth",
-      "programme_count": 184,
+      "programme_count": 186,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1266,7 +1266,7 @@
     {
       "name": "CCTV-9 记录",
       "source": "gdct_noauth",
-      "programme_count": 291,
+      "programme_count": 297,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1392,7 +1392,7 @@
     {
       "name": "CETV-1",
       "source": "gdct_noauth",
-      "programme_count": 557,
+      "programme_count": 558,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1473,7 +1473,7 @@
     {
       "name": "三沙卫视",
       "source": "gdct_noauth",
-      "programme_count": 359,
+      "programme_count": 360,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1491,7 +1491,7 @@
     {
       "name": "东方卫视",
       "source": "gdct_noauth",
-      "programme_count": 342,
+      "programme_count": 339,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1509,7 +1509,7 @@
     {
       "name": "东莞新闻综合",
       "source": "gdct_noauth",
-      "programme_count": 263,
+      "programme_count": 259,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1518,7 +1518,7 @@
     {
       "name": "中国天气",
       "source": "gdct_noauth",
-      "programme_count": 656,
+      "programme_count": 657,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1599,7 +1599,7 @@
     {
       "name": "兵团卫视",
       "source": "gdct_noauth",
-      "programme_count": 420,
+      "programme_count": 417,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1608,7 +1608,7 @@
     {
       "name": "内蒙古卫视",
       "source": "gdct_noauth",
-      "programme_count": 478,
+      "programme_count": 477,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1617,7 +1617,7 @@
     {
       "name": "北京卫视",
       "source": "gdct_noauth",
-      "programme_count": 362,
+      "programme_count": 364,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1626,7 +1626,7 @@
     {
       "name": "北京卫视4K",
       "source": "gdct_noauth",
-      "programme_count": 365,
+      "programme_count": 367,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1635,19 +1635,19 @@
     {
       "name": "南方购物",
       "source": "gdct_noauth",
-      "programme_count": 329,
+      "programme_count": 376,
       "date_range": {
         "start": "2026-11-28",
-        "end": "2026-12-04"
+        "end": "2026-12-05"
       }
     },
     {
       "name": "南方购物-精选",
       "source": "gdct_noauth",
-      "programme_count": 329,
+      "programme_count": 376,
       "date_range": {
         "start": "2026-11-28",
-        "end": "2026-12-04"
+        "end": "2026-12-05"
       }
     },
     {
@@ -1671,7 +1671,7 @@
     {
       "name": "吉林卫视",
       "source": "gdct_noauth",
-      "programme_count": 403,
+      "programme_count": 401,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1689,7 +1689,7 @@
     {
       "name": "嘉佳卡通",
       "source": "gdct_noauth",
-      "programme_count": 1521,
+      "programme_count": 1550,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1725,7 +1725,7 @@
     {
       "name": "大湾区卫视",
       "source": "gdct_noauth",
-      "programme_count": 170,
+      "programme_count": 171,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1743,7 +1743,7 @@
     {
       "name": "天津卫视",
       "source": "gdct_noauth",
-      "programme_count": 372,
+      "programme_count": 371,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1770,7 +1770,7 @@
     {
       "name": "宜和购物",
       "source": "gdct_noauth",
-      "programme_count": 346,
+      "programme_count": 351,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1815,7 +1815,7 @@
     {
       "name": "山西卫视",
       "source": "gdct_noauth",
-      "programme_count": 408,
+      "programme_count": 406,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1842,10 +1842,10 @@
     {
       "name": "广东体育",
       "source": "gdct_noauth",
-      "programme_count": 583,
+      "programme_count": 680,
       "date_range": {
         "start": "2026-11-28",
-        "end": "2026-12-04"
+        "end": "2026-12-05"
       }
     },
     {
@@ -1860,7 +1860,7 @@
     {
       "name": "广东卫视4K",
       "source": "gdct_noauth",
-      "programme_count": 391,
+      "programme_count": 390,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -1887,10 +1887,10 @@
     {
       "name": "广东新闻",
       "source": "gdct_noauth",
-      "programme_count": 324,
+      "programme_count": 370,
       "date_range": {
         "start": "2026-11-28",
-        "end": "2026-12-04"
+        "end": "2026-12-05"
       }
     },
     {
@@ -1950,7 +1950,7 @@
     {
       "name": "广西卫视",
       "source": "gdct_noauth",
-      "programme_count": 390,
+      "programme_count": 388,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2067,7 +2067,7 @@
     {
       "name": "江苏卫视",
       "source": "gdct_noauth",
-      "programme_count": 310,
+      "programme_count": 307,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2085,7 +2085,7 @@
     {
       "name": "江西卫视",
       "source": "gdct_noauth",
-      "programme_count": 414,
+      "programme_count": 416,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2121,7 +2121,7 @@
     {
       "name": "河南卫视",
       "source": "gdct_noauth",
-      "programme_count": 426,
+      "programme_count": 422,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2139,7 +2139,7 @@
     {
       "name": "浙江卫视",
       "source": "gdct_noauth",
-      "programme_count": 401,
+      "programme_count": 400,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2166,7 +2166,7 @@
     {
       "name": "深圳卫视",
       "source": "gdct_noauth",
-      "programme_count": 484,
+      "programme_count": 477,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2175,7 +2175,7 @@
     {
       "name": "深圳卫视4K",
       "source": "gdct_noauth",
-      "programme_count": 484,
+      "programme_count": 477,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2184,7 +2184,7 @@
     {
       "name": "深圳少儿",
       "source": "gdct_noauth",
-      "programme_count": 292,
+      "programme_count": 238,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2229,7 +2229,7 @@
     {
       "name": "湖北卫视",
       "source": "gdct_noauth",
-      "programme_count": 328,
+      "programme_count": 333,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2337,7 +2337,7 @@
     {
       "name": "睛彩广场舞",
       "source": "gdct_noauth",
-      "programme_count": 111,
+      "programme_count": 93,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2346,7 +2346,7 @@
     {
       "name": "睛彩竞技",
       "source": "gdct_noauth",
-      "programme_count": 104,
+      "programme_count": 86,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2355,7 +2355,7 @@
     {
       "name": "睛彩篮球",
       "source": "gdct_noauth",
-      "programme_count": 81,
+      "programme_count": 71,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2364,7 +2364,7 @@
     {
       "name": "睛彩青少",
       "source": "gdct_noauth",
-      "programme_count": 106,
+      "programme_count": 94,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2418,7 +2418,7 @@
     {
       "name": "西藏卫视",
       "source": "gdct_noauth",
-      "programme_count": 373,
+      "programme_count": 376,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -2454,7 +2454,7 @@
     {
       "name": "金鹰卡通",
       "source": "gdct_noauth",
-      "programme_count": 242,
+      "programme_count": 139,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-05"
@@ -2508,7 +2508,7 @@
     {
       "name": "魅力时尚",
       "source": "gdct_noauth",
-      "programme_count": 80,
+      "programme_count": 66,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-05"
@@ -3525,7 +3525,7 @@
     {
       "name": "Access eClutch",
       "source": "mytv",
-      "programme_count": 533,
+      "programme_count": 536,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -3606,7 +3606,7 @@
     {
       "name": "eClutch Live 2",
       "source": "mytv",
-      "programme_count": 482,
+      "programme_count": 489,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4443,7 +4443,7 @@
     {
       "name": "澳視葡文",
       "source": "tdm",
-      "programme_count": 151,
+      "programme_count": 153,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4506,7 +4506,7 @@
     {
       "name": "浙江之江纪录",
       "source": "zj",
-      "programme_count": 433,
+      "programme_count": 467,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4515,7 +4515,7 @@
     {
       "name": "浙江卫视",
       "source": "zj",
-      "programme_count": 710,
+      "programme_count": 772,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4524,7 +4524,7 @@
     {
       "name": "浙江国际",
       "source": "zj",
-      "programme_count": 583,
+      "programme_count": 640,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4542,7 +4542,7 @@
     {
       "name": "浙江少儿频道",
       "source": "zj",
-      "programme_count": 1298,
+      "programme_count": 1442,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4551,7 +4551,7 @@
     {
       "name": "浙江教科影视",
       "source": "zj",
-      "programme_count": 1334,
+      "programme_count": 1500,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4560,7 +4560,7 @@
     {
       "name": "浙江新闻",
       "source": "zj",
-      "programme_count": 723,
+      "programme_count": 793,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4569,7 +4569,7 @@
     {
       "name": "浙江民生休闲",
       "source": "zj",
-      "programme_count": 831,
+      "programme_count": 919,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4578,7 +4578,7 @@
     {
       "name": "浙江经济生活",
       "source": "zj",
-      "programme_count": 872,
+      "programme_count": 965,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
@@ -4587,7 +4587,7 @@
     {
       "name": "浙江钱江都市",
       "source": "zj",
-      "programme_count": 1095,
+      "programme_count": 1219,
       "date_range": {
         "start": "2026-11-28",
         "end": "2026-12-06"
