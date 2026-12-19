@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19 18:06:50",
+  "generated_at": "2026-12-19 22:05:58",
   "channel_count": 509,
-  "programme_count": 144989,
+  "programme_count": 145267,
   "channels": [
     {
       "name": "ABC Australia 澳洲公廣頻道",
@@ -1077,7 +1077,7 @@
     {
       "name": "韓國娛樂台 KMTV",
       "source": "4gtv",
-      "programme_count": 326,
+      "programme_count": 324,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -1131,7 +1131,7 @@
     {
       "name": "CCTV-14 少儿",
       "source": "gdct_noauth",
-      "programme_count": 181,
+      "programme_count": 185,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -1212,7 +1212,7 @@
     {
       "name": "CCTV-4K",
       "source": "gdct_noauth",
-      "programme_count": 404,
+      "programme_count": 405,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -1392,7 +1392,7 @@
     {
       "name": "CETV-1",
       "source": "gdct_noauth",
-      "programme_count": 559,
+      "programme_count": 558,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -1608,7 +1608,7 @@
     {
       "name": "内蒙古卫视",
       "source": "gdct_noauth",
-      "programme_count": 453,
+      "programme_count": 452,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -1761,7 +1761,7 @@
     {
       "name": "安徽卫视",
       "source": "gdct_noauth",
-      "programme_count": 331,
+      "programme_count": 333,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -1815,7 +1815,7 @@
     {
       "name": "山西卫视",
       "source": "gdct_noauth",
-      "programme_count": 418,
+      "programme_count": 419,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -1860,7 +1860,7 @@
     {
       "name": "广东卫视4K",
       "source": "gdct_noauth",
-      "programme_count": 388,
+      "programme_count": 387,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -1950,7 +1950,7 @@
     {
       "name": "广西卫视",
       "source": "gdct_noauth",
-      "programme_count": 393,
+      "programme_count": 394,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2121,7 +2121,7 @@
     {
       "name": "河南卫视",
       "source": "gdct_noauth",
-      "programme_count": 414,
+      "programme_count": 413,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2139,7 +2139,7 @@
     {
       "name": "浙江卫视",
       "source": "gdct_noauth",
-      "programme_count": 415,
+      "programme_count": 414,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2184,7 +2184,7 @@
     {
       "name": "深圳少儿",
       "source": "gdct_noauth",
-      "programme_count": 212,
+      "programme_count": 191,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2229,7 +2229,7 @@
     {
       "name": "湖北卫视",
       "source": "gdct_noauth",
-      "programme_count": 275,
+      "programme_count": 279,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2238,7 +2238,7 @@
     {
       "name": "湖南卫视",
       "source": "gdct_noauth",
-      "programme_count": 404,
+      "programme_count": 405,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2337,7 +2337,7 @@
     {
       "name": "睛彩广场舞",
       "source": "gdct_noauth",
-      "programme_count": 78,
+      "programme_count": 74,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2346,7 +2346,7 @@
     {
       "name": "睛彩竞技",
       "source": "gdct_noauth",
-      "programme_count": 84,
+      "programme_count": 80,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2355,7 +2355,7 @@
     {
       "name": "睛彩篮球",
       "source": "gdct_noauth",
-      "programme_count": 65,
+      "programme_count": 61,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2364,7 +2364,7 @@
     {
       "name": "睛彩青少",
       "source": "gdct_noauth",
-      "programme_count": 98,
+      "programme_count": 93,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2418,7 +2418,7 @@
     {
       "name": "西藏卫视",
       "source": "gdct_noauth",
-      "programme_count": 362,
+      "programme_count": 364,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2508,7 +2508,7 @@
     {
       "name": "魅力时尚",
       "source": "gdct_noauth",
-      "programme_count": 68,
+      "programme_count": 62,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-20"
@@ -2688,7 +2688,7 @@
     {
       "name": "ARIRANG TV",
       "source": "litv",
-      "programme_count": 344,
+      "programme_count": 327,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2697,7 +2697,7 @@
     {
       "name": "CLASSICA",
       "source": "litv",
-      "programme_count": 163,
+      "programme_count": 154,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2706,7 +2706,7 @@
     {
       "name": "CNEX Doc",
       "source": "litv",
-      "programme_count": 195,
+      "programme_count": 186,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2715,7 +2715,7 @@
     {
       "name": "DaVinCi",
       "source": "litv",
-      "programme_count": 648,
+      "programme_count": 618,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2724,7 +2724,7 @@
     {
       "name": "DayStar",
       "source": "litv",
-      "programme_count": 314,
+      "programme_count": 300,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2733,7 +2733,7 @@
     {
       "name": "EDGE sport",
       "source": "litv",
-      "programme_count": 705,
+      "programme_count": 667,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2742,7 +2742,7 @@
     {
       "name": "ELTV英語學習台",
       "source": "litv",
-      "programme_count": 336,
+      "programme_count": 320,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2751,7 +2751,7 @@
     {
       "name": "Focus歡樂綜合台",
       "source": "litv",
-      "programme_count": 141,
+      "programme_count": 132,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2760,7 +2760,7 @@
     {
       "name": "Focus焦點電影台",
       "source": "litv",
-      "programme_count": 86,
+      "programme_count": 81,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2769,7 +2769,7 @@
     {
       "name": "Focus風采戲劇台",
       "source": "litv",
-      "programme_count": 185,
+      "programme_count": 175,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2778,7 +2778,7 @@
     {
       "name": "FTV戲劇",
       "source": "litv",
-      "programme_count": 144,
+      "programme_count": 137,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2787,7 +2787,7 @@
     {
       "name": "FTV旅遊",
       "source": "litv",
-      "programme_count": 307,
+      "programme_count": 290,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2796,7 +2796,7 @@
     {
       "name": "FTV綜藝",
       "source": "litv",
-      "programme_count": 130,
+      "programme_count": 124,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2805,7 +2805,7 @@
     {
       "name": "GINX",
       "source": "litv",
-      "programme_count": 198,
+      "programme_count": 186,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2832,7 +2832,7 @@
     {
       "name": "HakkaTV",
       "source": "litv",
-      "programme_count": 281,
+      "programme_count": 271,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2841,7 +2841,7 @@
     {
       "name": "INULTRA",
       "source": "litv",
-      "programme_count": 273,
+      "programme_count": 259,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2850,7 +2850,7 @@
     {
       "name": "KMTV HD",
       "source": "litv",
-      "programme_count": 242,
+      "programme_count": 227,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2859,7 +2859,7 @@
     {
       "name": "LiTV 民視台灣台",
       "source": "litv",
-      "programme_count": 167,
+      "programme_count": 158,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2895,7 +2895,7 @@
     {
       "name": "LiTV民視",
       "source": "litv",
-      "programme_count": 233,
+      "programme_count": 232,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2904,7 +2904,7 @@
     {
       "name": "LiTV民視第一台",
       "source": "litv",
-      "programme_count": 223,
+      "programme_count": 212,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2913,7 +2913,7 @@
     {
       "name": "LiTV華視新聞",
       "source": "litv",
-      "programme_count": 169,
+      "programme_count": 168,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2922,7 +2922,7 @@
     {
       "name": "MCE 我的歐洲電影",
       "source": "litv",
-      "programme_count": 103,
+      "programme_count": 96,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2931,7 +2931,7 @@
     {
       "name": "Mezzo Live",
       "source": "litv",
-      "programme_count": 127,
+      "programme_count": 122,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2949,7 +2949,7 @@
     {
       "name": "Nice Bingo",
       "source": "litv",
-      "programme_count": 312,
+      "programme_count": 300,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2958,7 +2958,7 @@
     {
       "name": "Nice TV",
       "source": "litv",
-      "programme_count": 168,
+      "programme_count": 160,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2976,7 +2976,7 @@
     {
       "name": "Smart知識台",
       "source": "litv",
-      "programme_count": 155,
+      "programme_count": 149,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2985,7 +2985,7 @@
     {
       "name": "TRACEsport",
       "source": "litv",
-      "programme_count": 336,
+      "programme_count": 320,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -2994,7 +2994,7 @@
     {
       "name": "TRACEUrban",
       "source": "litv",
-      "programme_count": 57,
+      "programme_count": 48,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3048,7 +3048,7 @@
     {
       "name": "八大精彩台",
       "source": "litv",
-      "programme_count": 216,
+      "programme_count": 205,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3057,7 +3057,7 @@
     {
       "name": "八大綜藝台",
       "source": "litv",
-      "programme_count": 208,
+      "programme_count": 196,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3066,7 +3066,7 @@
     {
       "name": "公視戲劇",
       "source": "litv",
-      "programme_count": 140,
+      "programme_count": 134,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3093,7 +3093,7 @@
     {
       "name": "博斯網球台",
       "source": "litv",
-      "programme_count": 82,
+      "programme_count": 81,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3102,7 +3102,7 @@
     {
       "name": "博斯運動一台",
       "source": "litv",
-      "programme_count": 78,
+      "programme_count": 77,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3120,7 +3120,7 @@
     {
       "name": "博斯高球1台",
       "source": "litv",
-      "programme_count": 58,
+      "programme_count": 57,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3147,7 +3147,7 @@
     {
       "name": "原住民族電視台",
       "source": "litv",
-      "programme_count": 216,
+      "programme_count": 207,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3156,7 +3156,7 @@
     {
       "name": "台灣戲劇台",
       "source": "litv",
-      "programme_count": 177,
+      "programme_count": 168,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3183,7 +3183,7 @@
     {
       "name": "國會頻道1台",
       "source": "litv",
-      "programme_count": 44,
+      "programme_count": 55,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3192,7 +3192,7 @@
     {
       "name": "國會頻道2台",
       "source": "litv",
-      "programme_count": 41,
+      "programme_count": 47,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3201,7 +3201,7 @@
     {
       "name": "寰宇新聞一台",
       "source": "litv",
-      "programme_count": 174,
+      "programme_count": 165,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3210,7 +3210,7 @@
     {
       "name": "寰宇新聞台灣台",
       "source": "litv",
-      "programme_count": 168,
+      "programme_count": 160,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3219,7 +3219,7 @@
     {
       "name": "寰宇財經台",
       "source": "litv",
-      "programme_count": 169,
+      "programme_count": 161,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3228,7 +3228,7 @@
     {
       "name": "寵物頻道",
       "source": "litv",
-      "programme_count": 195,
+      "programme_count": 187,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3237,7 +3237,7 @@
     {
       "name": "影迷數位紀實台",
       "source": "litv",
-      "programme_count": 177,
+      "programme_count": 169,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3246,7 +3246,7 @@
     {
       "name": "影迷數位電影台",
       "source": "litv",
-      "programme_count": 91,
+      "programme_count": 87,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3255,7 +3255,7 @@
     {
       "name": "智林體育台",
       "source": "litv",
-      "programme_count": 51,
+      "programme_count": 49,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3282,7 +3282,7 @@
     {
       "name": "東森購物1台",
       "source": "litv",
-      "programme_count": 252,
+      "programme_count": 240,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3291,7 +3291,7 @@
     {
       "name": "東森購物2台",
       "source": "litv",
-      "programme_count": 252,
+      "programme_count": 240,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3300,7 +3300,7 @@
     {
       "name": "東森購物測試頻道",
       "source": "litv",
-      "programme_count": 252,
+      "programme_count": 240,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3309,7 +3309,7 @@
     {
       "name": "民視新聞台",
       "source": "litv",
-      "programme_count": 153,
+      "programme_count": 152,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3318,7 +3318,7 @@
     {
       "name": "第1商業",
       "source": "litv",
-      "programme_count": 300,
+      "programme_count": 284,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3327,7 +3327,7 @@
     {
       "name": "豬哥亮歌廳秀",
       "source": "litv",
-      "programme_count": 155,
+      "programme_count": 147,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3336,7 +3336,7 @@
     {
       "name": "采昌影劇",
       "source": "litv",
-      "programme_count": 125,
+      "programme_count": 124,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3345,7 +3345,7 @@
     {
       "name": "靖天卡通台",
       "source": "litv",
-      "programme_count": 310,
+      "programme_count": 300,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3354,7 +3354,7 @@
     {
       "name": "靖天國際台",
       "source": "litv",
-      "programme_count": 305,
+      "programme_count": 289,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3363,7 +3363,7 @@
     {
       "name": "靖天戲劇",
       "source": "litv",
-      "programme_count": 190,
+      "programme_count": 179,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3372,7 +3372,7 @@
     {
       "name": "靖天日本台",
       "source": "litv",
-      "programme_count": 250,
+      "programme_count": 238,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3381,7 +3381,7 @@
     {
       "name": "靖天映畫台",
       "source": "litv",
-      "programme_count": 87,
+      "programme_count": 82,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3390,7 +3390,7 @@
     {
       "name": "靖天綜合台",
       "source": "litv",
-      "programme_count": 175,
+      "programme_count": 167,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3399,7 +3399,7 @@
     {
       "name": "靖天育樂",
       "source": "litv",
-      "programme_count": 203,
+      "programme_count": 194,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3408,7 +3408,7 @@
     {
       "name": "靖天資訊",
       "source": "litv",
-      "programme_count": 174,
+      "programme_count": 166,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3417,7 +3417,7 @@
     {
       "name": "靖天電影",
       "source": "litv",
-      "programme_count": 91,
+      "programme_count": 86,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3426,7 +3426,7 @@
     {
       "name": "靖洋戲劇台",
       "source": "litv",
-      "programme_count": 175,
+      "programme_count": 167,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3453,7 +3453,7 @@
     {
       "name": "黃金八點檔",
       "source": "litv",
-      "programme_count": 108,
+      "programme_count": 101,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3498,7 +3498,7 @@
     {
       "name": "龍華洋片台",
       "source": "litv",
-      "programme_count": 96,
+      "programme_count": 91,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3507,7 +3507,7 @@
     {
       "name": "龍華經典台",
       "source": "litv",
-      "programme_count": 86,
+      "programme_count": 81,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -3516,7 +3516,7 @@
     {
       "name": "龍華電影台",
       "source": "litv",
-      "programme_count": 89,
+      "programme_count": 88,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -4497,7 +4497,7 @@
     {
       "name": "浙江之江纪录",
       "source": "zj",
-      "programme_count": 432,
+      "programme_count": 463,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -4506,7 +4506,7 @@
     {
       "name": "浙江卫视",
       "source": "zj",
-      "programme_count": 737,
+      "programme_count": 807,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -4515,7 +4515,7 @@
     {
       "name": "浙江国际",
       "source": "zj",
-      "programme_count": 599,
+      "programme_count": 644,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -4533,7 +4533,7 @@
     {
       "name": "浙江少儿频道",
       "source": "zj",
-      "programme_count": 1274,
+      "programme_count": 1445,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -4542,7 +4542,7 @@
     {
       "name": "浙江教科影视",
       "source": "zj",
-      "programme_count": 1327,
+      "programme_count": 1501,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -4551,7 +4551,7 @@
     {
       "name": "浙江新闻",
       "source": "zj",
-      "programme_count": 750,
+      "programme_count": 830,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -4560,7 +4560,7 @@
     {
       "name": "浙江民生休闲",
       "source": "zj",
-      "programme_count": 821,
+      "programme_count": 909,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -4569,7 +4569,7 @@
     {
       "name": "浙江经济生活",
       "source": "zj",
-      "programme_count": 875,
+      "programme_count": 971,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
@@ -4578,7 +4578,7 @@
     {
       "name": "浙江钱江都市",
       "source": "zj",
-      "programme_count": 1119,
+      "programme_count": 1252,
       "date_range": {
         "start": "2026-12-13",
         "end": "2026-12-21"
